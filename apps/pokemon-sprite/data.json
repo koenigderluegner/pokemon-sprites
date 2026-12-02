@@ -140500,6 +140500,25 @@
       },
       {
         "regular": {
+          "name": "Rayquaza-Mega-Switch-Showdown",
+          "slug": "rayquaza-mega-showdown",
+          "cssClass": ".pokesprite.pokemon.rayquaza-mega-showdown.switch",
+          "modifiers": [
+            "switch"
+          ]
+        },
+        "shiny": {
+          "name": "Rayquaza-Mega-Switch-Showdown-★",
+          "slug": "rayquaza-mega-showdown",
+          "cssClass": ".pokesprite.pokemon.rayquaza-mega-showdown.shiny.switch",
+          "modifiers": [
+            "shiny",
+            "switch"
+          ]
+        }
+      },
+      {
+        "regular": {
           "name": "Rayquaza-Mega-Switch-SwSh",
           "slug": "rayquaza-mega-sw-sh",
           "cssClass": ".pokesprite.pokemon.rayquaza-mega-sw-sh.switch",
