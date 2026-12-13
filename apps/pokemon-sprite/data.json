@@ -223985,6 +223985,27 @@
       },
       {
         "regular": {
+          "name": "Alcremie-Bonus-Pokopia-DolledUp",
+          "slug": "alcremie-pokopia-dolled-up",
+          "cssClass": ".pokesprite.pokemon.alcremie-pokopia-dolled-up",
+          "categories": [
+            "bonus"
+          ]
+        },
+        "shiny": {
+          "name": "Alcremie-Bonus-Pokopia-DolledUp-★",
+          "slug": "alcremie-pokopia-dolled-up",
+          "cssClass": ".pokesprite.pokemon.alcremie-pokopia-dolled-up.shiny",
+          "modifiers": [
+            "shiny"
+          ],
+          "categories": [
+            "bonus"
+          ]
+        }
+      },
+      {
+        "regular": {
           "name": "Alcremie-CaramelSwirlCream-BerrySweet-Bonus-CaféRemix-BulbasaurGreen",
           "slug": "alcremie-caramel-swirl-cream-berry-sweet-cafe-remix-bulbasaur-green",
           "cssClass": ".pokesprite.pokemon.alcremie-caramel-swirl-cream-berry-sweet-cafe-remix-bulbasaur-green",
