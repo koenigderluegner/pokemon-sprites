@@ -223985,19 +223985,44 @@
       },
       {
         "regular": {
-          "name": "Alcremie-Bonus-Pokopia-DolledUp",
-          "slug": "alcremie-pokopia-dolled-up",
-          "cssClass": ".pokesprite.pokemon.alcremie-pokopia-dolled-up",
+          "name": "Alcremie-Bonus-Pokopia-Galcremie",
+          "slug": "alcremie-pokopia-galcremie",
+          "cssClass": ".pokesprite.pokemon.alcremie-pokopia-galcremie",
           "categories": [
             "bonus"
           ]
         },
         "shiny": {
-          "name": "Alcremie-Bonus-Pokopia-DolledUp-★",
-          "slug": "alcremie-pokopia-dolled-up",
-          "cssClass": ".pokesprite.pokemon.alcremie-pokopia-dolled-up.shiny",
+          "name": "Alcremie-Bonus-Pokopia-Galcremie-★",
+          "slug": "alcremie-pokopia-galcremie",
+          "cssClass": ".pokesprite.pokemon.alcremie-pokopia-galcremie.shiny",
           "modifiers": [
             "shiny"
+          ],
+          "categories": [
+            "bonus"
+          ]
+        }
+      },
+      {
+        "regular": {
+          "name": "Alcremie-Bonus-Pokopia-Galcremie-3DS",
+          "slug": "alcremie-pokopia-galcremie",
+          "cssClass": ".pokesprite.pokemon.alcremie-pokopia-galcremie.n3ds",
+          "modifiers": [
+            "n3ds"
+          ],
+          "categories": [
+            "bonus"
+          ]
+        },
+        "shiny": {
+          "name": "Alcremie-Bonus-Pokopia-Galcremie-3DS-★",
+          "slug": "alcremie-pokopia-galcremie",
+          "cssClass": ".pokesprite.pokemon.alcremie-pokopia-galcremie.shiny.n3ds",
+          "modifiers": [
+            "shiny",
+            "n3ds"
           ],
           "categories": [
             "bonus"
