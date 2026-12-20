@@ -55544,6 +55544,52 @@
             "shiny"
           ]
         }
+      },
+      {
+        "regular": {
+          "name": "Tangela-GO-Holiday2026",
+          "slug": "tangela-holiday2026",
+          "cssClass": ".pokesprite.pokemon.tangela-holiday2026",
+          "categories": [
+            "go"
+          ]
+        },
+        "shiny": {
+          "name": "Tangela-GO-Holiday2026-★",
+          "slug": "tangela-holiday2026",
+          "cssClass": ".pokesprite.pokemon.tangela-holiday2026.shiny",
+          "modifiers": [
+            "shiny"
+          ],
+          "categories": [
+            "go"
+          ]
+        }
+      },
+      {
+        "regular": {
+          "name": "Tangela-GO-Holiday2026-3DS",
+          "slug": "tangela-holiday2026",
+          "cssClass": ".pokesprite.pokemon.tangela-holiday2026.n3ds",
+          "modifiers": [
+            "n3ds"
+          ],
+          "categories": [
+            "go"
+          ]
+        },
+        "shiny": {
+          "name": "Tangela-GO-Holiday2026-3DS-★",
+          "slug": "tangela-holiday2026",
+          "cssClass": ".pokesprite.pokemon.tangela-holiday2026.shiny.n3ds",
+          "modifiers": [
+            "shiny",
+            "n3ds"
+          ],
+          "categories": [
+            "go"
+          ]
+        }
       }
     ]
   },
@@ -89257,6 +89303,27 @@
           "name": "Wooper-GO-Fashion2023-F-★",
           "slug": "wooper-fashion2023-f",
           "cssClass": ".pokesprite.pokemon.wooper-fashion2023-f.shiny",
+          "modifiers": [
+            "shiny"
+          ],
+          "categories": [
+            "go"
+          ]
+        }
+      },
+      {
+        "regular": {
+          "name": "Wooper-Paldea-GO-Holiday2026",
+          "slug": "wooper-paldea-holiday2026",
+          "cssClass": ".pokesprite.pokemon.wooper-paldea-holiday2026",
+          "categories": [
+            "go"
+          ]
+        },
+        "shiny": {
+          "name": "Wooper-Paldea-GO-Holiday2026-★",
+          "slug": "wooper-paldea-holiday2026",
+          "cssClass": ".pokesprite.pokemon.wooper-paldea-holiday2026.shiny",
           "modifiers": [
             "shiny"
           ],
@@ -160716,6 +160783,98 @@
           "modifiers": [
             "shiny",
             "n3ds"
+          ]
+        }
+      },
+      {
+        "regular": {
+          "name": "Tangrowth-GO-Holiday2026",
+          "slug": "tangrowth-holiday2026",
+          "cssClass": ".pokesprite.pokemon.tangrowth-holiday2026",
+          "categories": [
+            "go"
+          ]
+        },
+        "shiny": {
+          "name": "Tangrowth-GO-Holiday2026-★",
+          "slug": "tangrowth-holiday2026",
+          "cssClass": ".pokesprite.pokemon.tangrowth-holiday2026.shiny",
+          "modifiers": [
+            "shiny"
+          ],
+          "categories": [
+            "go"
+          ]
+        }
+      },
+      {
+        "regular": {
+          "name": "Tangrowth-GO-Holiday2026-3DS",
+          "slug": "tangrowth-holiday2026",
+          "cssClass": ".pokesprite.pokemon.tangrowth-holiday2026.n3ds",
+          "modifiers": [
+            "n3ds"
+          ],
+          "categories": [
+            "go"
+          ]
+        },
+        "shiny": {
+          "name": "Tangrowth-GO-Holiday2026-3DS-★",
+          "slug": "tangrowth-holiday2026",
+          "cssClass": ".pokesprite.pokemon.tangrowth-holiday2026.shiny.n3ds",
+          "modifiers": [
+            "shiny",
+            "n3ds"
+          ],
+          "categories": [
+            "go"
+          ]
+        }
+      },
+      {
+        "regular": {
+          "name": "Tangrowth-GO-Holiday2026-F",
+          "slug": "tangrowth-holiday2026-f",
+          "cssClass": ".pokesprite.pokemon.tangrowth-holiday2026-f",
+          "categories": [
+            "go"
+          ]
+        },
+        "shiny": {
+          "name": "Tangrowth-GO-Holiday2026-F-★",
+          "slug": "tangrowth-holiday2026-f",
+          "cssClass": ".pokesprite.pokemon.tangrowth-holiday2026-f.shiny",
+          "modifiers": [
+            "shiny"
+          ],
+          "categories": [
+            "go"
+          ]
+        }
+      },
+      {
+        "regular": {
+          "name": "Tangrowth-GO-Holiday2026-F-3DS",
+          "slug": "tangrowth-holiday2026-f",
+          "cssClass": ".pokesprite.pokemon.tangrowth-holiday2026-f.n3ds",
+          "modifiers": [
+            "n3ds"
+          ],
+          "categories": [
+            "go"
+          ]
+        },
+        "shiny": {
+          "name": "Tangrowth-GO-Holiday2026-F-3DS-★",
+          "slug": "tangrowth-holiday2026-f",
+          "cssClass": ".pokesprite.pokemon.tangrowth-holiday2026-f.shiny.n3ds",
+          "modifiers": [
+            "shiny",
+            "n3ds"
+          ],
+          "categories": [
+            "go"
           ]
         }
       },
@@ -284374,6 +284533,52 @@
           "modifiers": [
             "n3ds",
             "shiny"
+          ]
+        }
+      },
+      {
+        "regular": {
+          "name": "Clodsire-Paldea-GO-Holiday2026",
+          "slug": "clodsire-paldea-holiday2026",
+          "cssClass": ".pokesprite.pokemon.clodsire-paldea-holiday2026",
+          "categories": [
+            "go"
+          ]
+        },
+        "shiny": {
+          "name": "Clodsire-Paldea-GO-Holiday2026-★",
+          "slug": "clodsire-paldea-holiday2026",
+          "cssClass": ".pokesprite.pokemon.clodsire-paldea-holiday2026.shiny",
+          "modifiers": [
+            "shiny"
+          ],
+          "categories": [
+            "go"
+          ]
+        }
+      },
+      {
+        "regular": {
+          "name": "Clodsire-Paldea-GO-Holiday2026-3DS",
+          "slug": "clodsire-paldea-holiday2026",
+          "cssClass": ".pokesprite.pokemon.clodsire-paldea-holiday2026.n3ds",
+          "modifiers": [
+            "n3ds"
+          ],
+          "categories": [
+            "go"
+          ]
+        },
+        "shiny": {
+          "name": "Clodsire-Paldea-GO-Holiday2026-3DS-★",
+          "slug": "clodsire-paldea-holiday2026",
+          "cssClass": ".pokesprite.pokemon.clodsire-paldea-holiday2026.shiny.n3ds",
+          "modifiers": [
+            "shiny",
+            "n3ds"
+          ],
+          "categories": [
+            "go"
           ]
         }
       },
