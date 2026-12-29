@@ -1,3 +1,5 @@
+import { finished } from 'stream/promises';
+import { prebuilts, selectEntries, type Prebuilt } from '../shared/prebuilts';
 import fs from 'fs/promises';
 import { createWriteStream, WriteStream } from 'fs';
 import path from 'path';
@@ -10,28 +12,26 @@ async function main() {
     const pokemonEntries: PokemonEntry[] = JSON.parse(dataContent);
 
     const previewPath = path.join(DOCS_DIR, 'preview.png');
-    fs.copyFile(path.join(__dirname, 'preview.png'), previewPath);
+    await fs.copyFile(path.join(__dirname, 'preview.png'), previewPath);
 
-    const indexPath = path.join(DOCS_DIR, 'index.html');
-    const writeStream = createWriteStream(indexPath, { encoding: 'utf-8' });
-
-    writeStream.on('finish', () => {
-      console.log('Successfully wrote index.html');
-    });
-
-    writeDocumentHeader(writeStream);
-    writeTableOfContents(writeStream);
-    writeTableHeader(writeStream);
-
-    for (const entry of pokemonEntries) {
-      writeTableSpriteRow(writeStream, entry);
+    for (const variant of [...prebuilts, undefined]) {
+      const page = variant?.page ?? 'credits.html';
+      const stream = createWriteStream(path.join(DOCS_DIR, page));
+      const done = finished(stream);
+      writeDocumentHeader(stream, variant);
+      if (variant) {
+        const entries = selectEntries(pokemonEntries, variant.id);
+        writeTableOfContents(stream);
+        writeTableHeader(stream);
+        for (const entry of entries) writeTableSpriteRow(stream, entry);
+        writeTableFooter(stream);
+      } else {
+        writeCredits(stream);
+      }
+      writeDocumentFooter(stream);
+      stream.end();
+      await done;
     }
-
-    writeTableFooter(writeStream);
-    writeCredits(writeStream);
-    writeDocumentFooter(writeStream);
-
-    writeStream.end();
   } catch (error) {
     console.error('Failed to generate docs:', error instanceof Error ? error.message : error);
     process.exit(1);
@@ -73,10 +73,9 @@ ${getIconFields(entry.icons[0], entry.species)}
 
   if (entry.icons.length > 1) {
     for (let i = 1; i < entry.icons.length; i++) {
-      const speciesNameFromIcon = entry.icons[0].regular.name.split('-')[0];
       stream.write(
         `<tr>
-${getIconFields(entry.icons[i], speciesNameFromIcon)}
+${getIconFields(entry.icons[i], entry.species)}
 </tr>`,
         'utf-8',
       );
@@ -124,11 +123,20 @@ function getIconFields(iconPair: PokemonIconPair, speciesName: string): string {
   }</div></td>`;
 }
 
-function writeDocumentHeader(stream: WriteStream) {
-  const title = 'Pokémon Sprite';
+function writeDocumentHeader(stream: WriteStream, variant?: Prebuilt) {
+  const page = variant?.page ?? 'credits.html';
+  const sheet = variant?.id === 'all' ? './spritesheet' : './' + variant?.id + '/spritesheet';
+  const navigation = [...prebuilts, { page: 'credits.html', label: 'Credits' }]
+    .map(
+      (item) =>
+        `<a href="./${item.page}"${item.page === page ? ' aria-current="page"' : ''}>${item.label}</a>`,
+    )
+    .join('');
+
+  const title = 'Pokémon Sprite - ' + (variant?.label ?? 'Credits');
   const description =
     'A collection of Pokémon menu sprites with a prebuilt spritesheet, metadata, and CSS classes for easy integration.';
-  const url = 'https://koenig.gg/pokemon-sprites/';
+  const url = 'https://koenig.gg/pokemon-sprites/' + (page === 'index.html' ? '' : page);
   const image = 'https://koenig.gg/pokemon-sprites/preview.png';
 
   stream.write(
@@ -153,7 +161,7 @@ function writeDocumentHeader(stream: WriteStream) {
     <meta property="twitter:image" content="${image}">
 
     <link href="./docs.css" rel="stylesheet"/>
-    <link href="./spritesheet.css" rel="stylesheet"/>
+    ${variant ? '<link href="' + sheet + '.css" rel="stylesheet"/>' : ''}
     <script type="text/javascript">
     function clipboard(text){
       navigator.clipboard.writeText(text);
@@ -178,7 +186,19 @@ function writeDocumentHeader(stream: WriteStream) {
     </script>
   </head>
   <body class="container">
-<h1>Pokémon sprites</h1>`,
+<h1>Pokémon sprites</h1>
+<nav aria-label="Sprite collections">${navigation}</nav>
+${
+  variant
+    ? `<section class="prebuilt">
+<h2>${variant.label} spritesheet</h2>
+<p>${variant.description}</p>
+<code>pokemon-sprites/prebuilts/${variant.id}/spritesheet.css</code>
+<p>Download both files to the same folder
+<a download href="${sheet}.css">CSS</a> and <a download href="${sheet}.png">PNG</a></p>
+</section>`
+    : ''
+}`,
     'utf-8',
   );
 }
@@ -197,7 +217,6 @@ function writeTableOfContents(stream: WriteStream) {
 <li><a href="#Sprigatito">#0906 Sprigatito</a></li>
 <li><a href="#Browt">#1026 Browt</a></li>
 <li><a href="#Egg">Eggs</a></li>
-<li><a href="#credits">Credits</a></li>
 </ul>`,
     'utf-8',
   );

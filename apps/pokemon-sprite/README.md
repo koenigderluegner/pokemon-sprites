@@ -1,6 +1,6 @@
 # pokemon-sprites
 
-A collection of Pokémon menu sprites and a prebuilt spritesheet.
+A collection of Pokémon menu sprites and three prebuilt spritesheets.
 
 ## Installation
 
@@ -32,12 +32,15 @@ The `sprites/` directory contains thousands of individual Pokémon menu sprites 
 
 ### Prebuilts
 
-The `prebuilts/default/` directory contains a generated spritesheet and its corresponding CSS file for easy integration into web projects.
+Choose one stylesheet and keep its corresponding `spritesheet.png` in the same folder.
 
-- `spritesheet.png`: A single image containing all sprites.
-- `spritesheet.css`: CSS classes for each sprite using `background-position`.
+| Directory | Preview | Included sprites |
+| --- | --- | --- |
+| `prebuilts/all/` | [All](https://koenig.gg/pokemon-sprites/) | Every sprite |
+| `prebuilts/basic/` | [Basic](https://koenig.gg/pokemon-sprites/basic.html) | Everything except GO, Bonus and 3DS |
+| `prebuilts/3ds/` | [3DS](https://koenig.gg/pokemon-sprites/3ds.html) | Prefers 3DS for each form and excludes GO and Bonus |
 
-**Path:** `node_modules/pokemon-sprites/prebuilts/default/`
+Existing users should change `prebuilts/default/` to `prebuilts/all/`. Copy the classes from the preview for your chosen sheet. For example, 3DS Beedrill uses `pokesprite pokemon beedrill n3ds`.
 
 ### Data
 
@@ -61,7 +64,7 @@ You can reference individual sprites directly if your build system supports it:
 1. Include the CSS file in your project:
 
 ```html
-<link rel="stylesheet" href="node_modules/pokemon-sprites/prebuilts/default/spritesheet.css" />
+<link rel="stylesheet" href="node_modules/pokemon-sprites/prebuilts/all/spritesheet.css" />
 ```
 
 2. Use the corresponding CSS classes:
@@ -77,5 +80,5 @@ For a detailed list, see the [prebuilt spritesheet documentation](https://koenig
 ## License
 
 The sprite images are © Nintendo/Creatures Inc./GAME FREAK Inc.
-Various artists made custom icons and colorings, see the [credits](https://koenig.gg/pokemon-sprites/#credits) for more information.
+Various artists made custom icons and colorings, see the [credits](https://koenig.gg/pokemon-sprites/credits.html) for more information.
 The code and packaging are licensed under the [MIT License](https://opensource.org/license/MIT).

@@ -86,8 +86,8 @@ function getIconMeta(iconName: string): IconMeta {
   if (sanitizedIconName.startsWith('Alcremie')) {
     sanitizedIconName = sanitizedIconName
       .replace(/sweet/g, '')
-      .replace(/swirlcream[^\w]/g, '-swirl')
-      .replace(/cream[^\w]/g, '-cream');
+      .replace(/swirlcream(?=-|$)/g, '-swirl')
+      .replace(/cream(?=-|$)/g, '-cream');
   }
   if (sanitizedIconName.startsWith('Urshifu')) {
     sanitizedIconName = sanitizedIconName.replace(/Rapid/g, 'RapidStrike');
@@ -101,7 +101,9 @@ function getIconMeta(iconName: string): IconMeta {
 
   const result: IconMeta = { name: iconName, slug: '', cssClass: '' };
 
-  let partsArray = sanitizedIconName.split('-');
+  const partsArray = sanitizedIconName
+    .split('-')
+    .map((part) => part.trim().replace(/^3ds$/i, '3DS'));
 
   partsArray[0] = partsArray[0]
     .replace(/Jangmoo/g, 'Jangmo-o')

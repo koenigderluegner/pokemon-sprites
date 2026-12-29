@@ -1,3 +1,4 @@
+import { prebuilts, selectEntries } from '../shared/prebuilts';
 import fs from 'fs/promises';
 import path from 'path';
 import { IconMeta, PokemonEntry } from '../shared/types';
@@ -42,47 +43,39 @@ function placeItemsWithMaxWidth(maxWidth: number) {
 }
 
 async function main() {
-  try {
-    const convertedPokemonEntries = await fs.readFile(DATA_JSON_PATH, {
-      encoding: 'utf8',
-    });
+  const entries: PokemonEntry[] = JSON.parse(await fs.readFile(DATA_JSON_PATH, 'utf8'));
+  layout.addAlgorithm('pokesprite-left-right', {
+    sort: (items: SpriteItem[]) => items,
+    placeItems: placeItemsWithMaxWidth(MAX_WIDTH),
+  });
 
-    const pokemonEntries: PokemonEntry[] = JSON.parse(convertedPokemonEntries);
-    const icons: IconMeta[] = pokemonEntries
-      .flatMap((entry) => entry.icons.flatMap((icon) => [icon.regular, icon.shiny]))
-      .filter((s): s is IconMeta => !!s);
-
-    const sprites = icons.map((s) => path.join(SPRITES_DIR, s.name + '.png'));
-    sprites.unshift(path.join(SPRITES_DIR, 'Placeholder.png'));
-
-    layout.addAlgorithm('pokesprite-left-right', {
-      sort: (items: any) => items,
-      placeItems: placeItemsWithMaxWidth(MAX_WIDTH),
-    });
-
-    spritesmith.run(
-      {
-        src: sprites,
-        algorithm:
-          'pokesprite-left-right' as Spritesmith.SpritesmithProcessImagesOptions['algorithm'],
-      },
-      async (err, result) => {
-        if (err) {
-          console.error('Spritesmith error:', err);
-          return;
-        }
-
-        const cssContent = generateCss(icons, result.coordinates);
-        await saveFiles(result.image, cssContent);
-        console.log('Spritesheet generation successful!');
-      },
+  for (const { id } of prebuilts) {
+    const icons = selectEntries(entries, id)
+      .flatMap((entry) => entry.icons.flatMap((pair) => [pair.regular, pair.shiny]))
+      .filter((icon): icon is IconMeta => !!icon);
+    const src = ['Placeholder', ...icons.map((icon) => icon.name)].map((name) =>
+      path.join(SPRITES_DIR, name + '.png'),
     );
-  } catch (error) {
-    console.error(
-      'Failed to generate spritesheet:',
-      error instanceof Error ? error.message : error,
-    );
-    process.exit(1);
+    const result = await new Promise<Spritesmith.SpritesmithResult>((resolve, reject) => {
+      spritesmith.run(
+        {
+          src,
+          algorithm:
+            'pokesprite-left-right' as Spritesmith.SpritesmithProcessImagesOptions['algorithm'],
+        },
+        (err, result) => (err ? reject(err) : resolve(result)),
+      );
+    });
+    const output = path.join(PREBUILTS_DIR, id);
+    const docs = id === 'all' ? DOCS_DIR : path.join(DOCS_DIR, id);
+    const css = generateCss(icons, result.coordinates);
+    const png = await sharp(result.image).png().toBuffer();
+    for (const dir of [output, docs]) {
+      await fs.mkdir(dir, { recursive: true });
+      await fs.writeFile(path.join(dir, 'spritesheet.png'), png);
+      await fs.writeFile(path.join(dir, 'spritesheet.css'), css);
+    }
+    console.log(id, icons.length, 'sprites');
   }
 }
 
@@ -96,10 +89,11 @@ function generateCss(
     basicStyles += `}`;
   }
 
+  const byName = new Map(iconMeta.map((icon) => [icon.name, icon]));
   const iconCss = Object.entries(coordinates)
     .map(([iconPath, { x, y }]) => {
       const iconName = path.basename(iconPath, '.png');
-      const iconMetaEntry = iconMeta.find((i) => i.name === iconName);
+      const iconMetaEntry = byName.get(iconName);
       if (iconMetaEntry) {
         const selector = USE_CSS_NESTING
           ? iconMetaEntry.cssClass.replace('.pokesprite.pokemon', '&')
@@ -118,21 +112,7 @@ function generateCss(
   }
 }
 
-async function saveFiles(imageBuffer: Buffer, cssContent: string) {
-  const png = sharp(imageBuffer).png();
-
-  try {
-    await fs.access(PREBUILTS_DIR);
-  } catch {
-    await fs.mkdir(PREBUILTS_DIR, { recursive: true });
-  }
-
-  await Promise.all([
-    png.toFile(path.join(DOCS_DIR, 'spritesheet.png')),
-    png.toFile(path.join(PREBUILTS_DIR, 'spritesheet.png')),
-    fs.writeFile(path.join(DOCS_DIR, 'spritesheet.css'), cssContent, 'utf8'),
-    fs.writeFile(path.join(PREBUILTS_DIR, 'spritesheet.css'), cssContent, 'utf8'),
-  ]);
-}
-
-main();
+main().catch((error) => {
+  console.error(error);
+  process.exitCode = 1;
+});

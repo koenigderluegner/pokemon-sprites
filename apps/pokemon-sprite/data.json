@@ -12094,18 +12094,22 @@
       {
         "regular": {
           "name": "Beedrill-Bonus-Anime-EP008-3DS ",
-          "slug": "beedrill-anime-ep008-3-ds ",
-          "cssClass": ".pokesprite.pokemon.beedrill-anime-ep008-3-ds ",
+          "slug": "beedrill-anime-ep008",
+          "cssClass": ".pokesprite.pokemon.beedrill-anime-ep008.n3ds",
+          "modifiers": [
+            "n3ds"
+          ],
           "categories": [
             "bonus"
           ]
         },
         "shiny": {
           "name": "Beedrill-Bonus-Anime-EP008-3DS -★",
-          "slug": "beedrill-anime-ep008-3-ds ",
-          "cssClass": ".pokesprite.pokemon.beedrill-anime-ep008-3-ds .shiny",
+          "slug": "beedrill-anime-ep008",
+          "cssClass": ".pokesprite.pokemon.beedrill-anime-ep008.shiny.n3ds",
           "modifiers": [
-            "shiny"
+            "shiny",
+            "n3ds"
           ],
           "categories": [
             "bonus"
@@ -221726,27 +221730,34 @@
       {
         "regular": {
           "name": "Alcremie-Caramelswirlcream",
-          "slug": "alcremie-caramelswirlcream",
-          "cssClass": ".pokesprite.pokemon.alcremie-caramelswirlcream"
+          "slug": "alcremie-caramel-swirl",
+          "cssClass": ".pokesprite.pokemon.alcremie-caramel-swirl"
         },
         "shiny": {
           "name": "Alcremie-Caramelswirlcream-★",
-          "slug": "alcremie-caramel-swirl★",
-          "cssClass": ".pokesprite.pokemon.alcremie-caramel-swirl★"
+          "slug": "alcremie-caramel-swirl",
+          "cssClass": ".pokesprite.pokemon.alcremie-caramel-swirl.shiny",
+          "modifiers": [
+            "shiny"
+          ]
         }
       },
       {
         "regular": {
           "name": "Alcremie-Caramelswirlcream-3DS",
-          "slug": "alcremie-caramel-swirl3-ds",
-          "cssClass": ".pokesprite.pokemon.alcremie-caramel-swirl3-ds"
+          "slug": "alcremie-caramel-swirl",
+          "cssClass": ".pokesprite.pokemon.alcremie-caramel-swirl.n3ds",
+          "modifiers": [
+            "n3ds"
+          ]
         },
         "shiny": {
           "name": "Alcremie-Caramelswirlcream-3DS-★",
-          "slug": "alcremie-caramel-swirl3-ds",
-          "cssClass": ".pokesprite.pokemon.alcremie-caramel-swirl3-ds.shiny",
+          "slug": "alcremie-caramel-swirl",
+          "cssClass": ".pokesprite.pokemon.alcremie-caramel-swirl.shiny.n3ds",
           "modifiers": [
-            "shiny"
+            "shiny",
+            "n3ds"
           ]
         }
       },
@@ -222025,27 +222036,34 @@
       {
         "regular": {
           "name": "Alcremie-Lemoncream",
-          "slug": "alcremie-lemoncream",
-          "cssClass": ".pokesprite.pokemon.alcremie-lemoncream"
+          "slug": "alcremie-lemon-cream",
+          "cssClass": ".pokesprite.pokemon.alcremie-lemon-cream"
         },
         "shiny": {
           "name": "Alcremie-Lemoncream-★",
-          "slug": "alcremie-lemon-cream★",
-          "cssClass": ".pokesprite.pokemon.alcremie-lemon-cream★"
+          "slug": "alcremie-lemon-cream",
+          "cssClass": ".pokesprite.pokemon.alcremie-lemon-cream.shiny",
+          "modifiers": [
+            "shiny"
+          ]
         }
       },
       {
         "regular": {
           "name": "Alcremie-Lemoncream-3DS",
-          "slug": "alcremie-lemon-cream3-ds",
-          "cssClass": ".pokesprite.pokemon.alcremie-lemon-cream3-ds"
+          "slug": "alcremie-lemon-cream",
+          "cssClass": ".pokesprite.pokemon.alcremie-lemon-cream.n3ds",
+          "modifiers": [
+            "n3ds"
+          ]
         },
         "shiny": {
           "name": "Alcremie-Lemoncream-3DS-★",
-          "slug": "alcremie-lemon-cream3-ds",
-          "cssClass": ".pokesprite.pokemon.alcremie-lemon-cream3-ds.shiny",
+          "slug": "alcremie-lemon-cream",
+          "cssClass": ".pokesprite.pokemon.alcremie-lemon-cream.shiny.n3ds",
           "modifiers": [
-            "shiny"
+            "shiny",
+            "n3ds"
           ]
         }
       },
@@ -222290,27 +222308,34 @@
       {
         "regular": {
           "name": "Alcremie-Matchacream",
-          "slug": "alcremie-matchacream",
-          "cssClass": ".pokesprite.pokemon.alcremie-matchacream"
+          "slug": "alcremie-matcha-cream",
+          "cssClass": ".pokesprite.pokemon.alcremie-matcha-cream"
         },
         "shiny": {
           "name": "Alcremie-Matchacream-★",
-          "slug": "alcremie-matcha-cream★",
-          "cssClass": ".pokesprite.pokemon.alcremie-matcha-cream★"
+          "slug": "alcremie-matcha-cream",
+          "cssClass": ".pokesprite.pokemon.alcremie-matcha-cream.shiny",
+          "modifiers": [
+            "shiny"
+          ]
         }
       },
       {
         "regular": {
           "name": "Alcremie-Matchacream-3DS",
-          "slug": "alcremie-matcha-cream3-ds",
-          "cssClass": ".pokesprite.pokemon.alcremie-matcha-cream3-ds"
+          "slug": "alcremie-matcha-cream",
+          "cssClass": ".pokesprite.pokemon.alcremie-matcha-cream.n3ds",
+          "modifiers": [
+            "n3ds"
+          ]
         },
         "shiny": {
           "name": "Alcremie-Matchacream-3DS-★",
-          "slug": "alcremie-matcha-cream3-ds",
-          "cssClass": ".pokesprite.pokemon.alcremie-matcha-cream3-ds.shiny",
+          "slug": "alcremie-matcha-cream",
+          "cssClass": ".pokesprite.pokemon.alcremie-matcha-cream.shiny.n3ds",
           "modifiers": [
-            "shiny"
+            "shiny",
+            "n3ds"
           ]
         }
       },
@@ -222555,27 +222580,34 @@
       {
         "regular": {
           "name": "Alcremie-Mintcream",
-          "slug": "alcremie-mintcream",
-          "cssClass": ".pokesprite.pokemon.alcremie-mintcream"
+          "slug": "alcremie-mint-cream",
+          "cssClass": ".pokesprite.pokemon.alcremie-mint-cream"
         },
         "shiny": {
           "name": "Alcremie-Mintcream-★",
-          "slug": "alcremie-mint-cream★",
-          "cssClass": ".pokesprite.pokemon.alcremie-mint-cream★"
+          "slug": "alcremie-mint-cream",
+          "cssClass": ".pokesprite.pokemon.alcremie-mint-cream.shiny",
+          "modifiers": [
+            "shiny"
+          ]
         }
       },
       {
         "regular": {
           "name": "Alcremie-Mintcream-3DS",
-          "slug": "alcremie-mint-cream3-ds",
-          "cssClass": ".pokesprite.pokemon.alcremie-mint-cream3-ds"
+          "slug": "alcremie-mint-cream",
+          "cssClass": ".pokesprite.pokemon.alcremie-mint-cream.n3ds",
+          "modifiers": [
+            "n3ds"
+          ]
         },
         "shiny": {
           "name": "Alcremie-Mintcream-3DS-★",
-          "slug": "alcremie-mint-cream3-ds",
-          "cssClass": ".pokesprite.pokemon.alcremie-mint-cream3-ds.shiny",
+          "slug": "alcremie-mint-cream",
+          "cssClass": ".pokesprite.pokemon.alcremie-mint-cream.shiny.n3ds",
           "modifiers": [
-            "shiny"
+            "shiny",
+            "n3ds"
           ]
         }
       },
@@ -222820,27 +222852,34 @@
       {
         "regular": {
           "name": "Alcremie-Rainbowswirlcream",
-          "slug": "alcremie-rainbowswirlcream",
-          "cssClass": ".pokesprite.pokemon.alcremie-rainbowswirlcream"
+          "slug": "alcremie-rainbow-swirl",
+          "cssClass": ".pokesprite.pokemon.alcremie-rainbow-swirl"
         },
         "shiny": {
           "name": "Alcremie-Rainbowswirlcream-★",
-          "slug": "alcremie-rainbow-swirl★",
-          "cssClass": ".pokesprite.pokemon.alcremie-rainbow-swirl★"
+          "slug": "alcremie-rainbow-swirl",
+          "cssClass": ".pokesprite.pokemon.alcremie-rainbow-swirl.shiny",
+          "modifiers": [
+            "shiny"
+          ]
         }
       },
       {
         "regular": {
           "name": "Alcremie-Rainbowswirlcream-3DS",
-          "slug": "alcremie-rainbow-swirl3-ds",
-          "cssClass": ".pokesprite.pokemon.alcremie-rainbow-swirl3-ds"
+          "slug": "alcremie-rainbow-swirl",
+          "cssClass": ".pokesprite.pokemon.alcremie-rainbow-swirl.n3ds",
+          "modifiers": [
+            "n3ds"
+          ]
         },
         "shiny": {
           "name": "Alcremie-Rainbowswirlcream-3DS-★",
-          "slug": "alcremie-rainbow-swirl3-ds",
-          "cssClass": ".pokesprite.pokemon.alcremie-rainbow-swirl3-ds.shiny",
+          "slug": "alcremie-rainbow-swirl",
+          "cssClass": ".pokesprite.pokemon.alcremie-rainbow-swirl.shiny.n3ds",
           "modifiers": [
-            "shiny"
+            "shiny",
+            "n3ds"
           ]
         }
       },
@@ -223085,27 +223124,34 @@
       {
         "regular": {
           "name": "Alcremie-Rubycream",
-          "slug": "alcremie-rubycream",
-          "cssClass": ".pokesprite.pokemon.alcremie-rubycream"
+          "slug": "alcremie-ruby-cream",
+          "cssClass": ".pokesprite.pokemon.alcremie-ruby-cream"
         },
         "shiny": {
           "name": "Alcremie-Rubycream-★",
-          "slug": "alcremie-ruby-cream★",
-          "cssClass": ".pokesprite.pokemon.alcremie-ruby-cream★"
+          "slug": "alcremie-ruby-cream",
+          "cssClass": ".pokesprite.pokemon.alcremie-ruby-cream.shiny",
+          "modifiers": [
+            "shiny"
+          ]
         }
       },
       {
         "regular": {
           "name": "Alcremie-Rubycream-3DS",
-          "slug": "alcremie-ruby-cream3-ds",
-          "cssClass": ".pokesprite.pokemon.alcremie-ruby-cream3-ds"
+          "slug": "alcremie-ruby-cream",
+          "cssClass": ".pokesprite.pokemon.alcremie-ruby-cream.n3ds",
+          "modifiers": [
+            "n3ds"
+          ]
         },
         "shiny": {
           "name": "Alcremie-Rubycream-3DS-★",
-          "slug": "alcremie-ruby-cream3-ds",
-          "cssClass": ".pokesprite.pokemon.alcremie-ruby-cream3-ds.shiny",
+          "slug": "alcremie-ruby-cream",
+          "cssClass": ".pokesprite.pokemon.alcremie-ruby-cream.shiny.n3ds",
           "modifiers": [
-            "shiny"
+            "shiny",
+            "n3ds"
           ]
         }
       },
@@ -223350,27 +223396,34 @@
       {
         "regular": {
           "name": "Alcremie-Rubyswirlcream",
-          "slug": "alcremie-rubyswirlcream",
-          "cssClass": ".pokesprite.pokemon.alcremie-rubyswirlcream"
+          "slug": "alcremie-ruby-swirl",
+          "cssClass": ".pokesprite.pokemon.alcremie-ruby-swirl"
         },
         "shiny": {
           "name": "Alcremie-Rubyswirlcream-★",
-          "slug": "alcremie-ruby-swirl★",
-          "cssClass": ".pokesprite.pokemon.alcremie-ruby-swirl★"
+          "slug": "alcremie-ruby-swirl",
+          "cssClass": ".pokesprite.pokemon.alcremie-ruby-swirl.shiny",
+          "modifiers": [
+            "shiny"
+          ]
         }
       },
       {
         "regular": {
           "name": "Alcremie-Rubyswirlcream-3DS",
-          "slug": "alcremie-ruby-swirl3-ds",
-          "cssClass": ".pokesprite.pokemon.alcremie-ruby-swirl3-ds"
+          "slug": "alcremie-ruby-swirl",
+          "cssClass": ".pokesprite.pokemon.alcremie-ruby-swirl.n3ds",
+          "modifiers": [
+            "n3ds"
+          ]
         },
         "shiny": {
           "name": "Alcremie-Rubyswirlcream-3DS-★",
-          "slug": "alcremie-ruby-swirl3-ds",
-          "cssClass": ".pokesprite.pokemon.alcremie-ruby-swirl3-ds.shiny",
+          "slug": "alcremie-ruby-swirl",
+          "cssClass": ".pokesprite.pokemon.alcremie-ruby-swirl.shiny.n3ds",
           "modifiers": [
-            "shiny"
+            "shiny",
+            "n3ds"
           ]
         }
       },
@@ -223615,27 +223668,34 @@
       {
         "regular": {
           "name": "Alcremie-Saltedcream",
-          "slug": "alcremie-saltedcream",
-          "cssClass": ".pokesprite.pokemon.alcremie-saltedcream"
+          "slug": "alcremie-salted-cream",
+          "cssClass": ".pokesprite.pokemon.alcremie-salted-cream"
         },
         "shiny": {
           "name": "Alcremie-Saltedcream-★",
-          "slug": "alcremie-salted-cream★",
-          "cssClass": ".pokesprite.pokemon.alcremie-salted-cream★"
+          "slug": "alcremie-salted-cream",
+          "cssClass": ".pokesprite.pokemon.alcremie-salted-cream.shiny",
+          "modifiers": [
+            "shiny"
+          ]
         }
       },
       {
         "regular": {
           "name": "Alcremie-Saltedcream-3DS",
-          "slug": "alcremie-salted-cream3-ds",
-          "cssClass": ".pokesprite.pokemon.alcremie-salted-cream3-ds"
+          "slug": "alcremie-salted-cream",
+          "cssClass": ".pokesprite.pokemon.alcremie-salted-cream.n3ds",
+          "modifiers": [
+            "n3ds"
+          ]
         },
         "shiny": {
           "name": "Alcremie-Saltedcream-3DS-★",
-          "slug": "alcremie-salted-cream3-ds",
-          "cssClass": ".pokesprite.pokemon.alcremie-salted-cream3-ds.shiny",
+          "slug": "alcremie-salted-cream",
+          "cssClass": ".pokesprite.pokemon.alcremie-salted-cream.shiny.n3ds",
           "modifiers": [
-            "shiny"
+            "shiny",
+            "n3ds"
           ]
         }
       },
@@ -223880,27 +223940,34 @@
       {
         "regular": {
           "name": "Alcremie-Vanillacream",
-          "slug": "alcremie-vanillacream",
-          "cssClass": ".pokesprite.pokemon.alcremie-vanillacream"
+          "slug": "alcremie-vanilla-cream",
+          "cssClass": ".pokesprite.pokemon.alcremie-vanilla-cream"
         },
         "shiny": {
           "name": "Alcremie-Vanillacream-★",
-          "slug": "alcremie-vanilla-cream★",
-          "cssClass": ".pokesprite.pokemon.alcremie-vanilla-cream★"
+          "slug": "alcremie-vanilla-cream",
+          "cssClass": ".pokesprite.pokemon.alcremie-vanilla-cream.shiny",
+          "modifiers": [
+            "shiny"
+          ]
         }
       },
       {
         "regular": {
           "name": "Alcremie-Vanillacream-3DS",
-          "slug": "alcremie-vanilla-cream3-ds",
-          "cssClass": ".pokesprite.pokemon.alcremie-vanilla-cream3-ds"
+          "slug": "alcremie-vanilla-cream",
+          "cssClass": ".pokesprite.pokemon.alcremie-vanilla-cream.n3ds",
+          "modifiers": [
+            "n3ds"
+          ]
         },
         "shiny": {
           "name": "Alcremie-Vanillacream-3DS-★",
-          "slug": "alcremie-vanilla-cream3-ds",
-          "cssClass": ".pokesprite.pokemon.alcremie-vanilla-cream3-ds.shiny",
+          "slug": "alcremie-vanilla-cream",
+          "cssClass": ".pokesprite.pokemon.alcremie-vanilla-cream.shiny.n3ds",
           "modifiers": [
-            "shiny"
+            "shiny",
+            "n3ds"
           ]
         }
       },
@@ -235528,18 +235595,22 @@
       {
         "regular": {
           "name": "Alcremie-MatchaCream-BerrySweet-Bonus-CaféRemix-GothoritaBlack-3ds",
-          "slug": "alcremie-matcha-cream-berry-sweet-cafe-remix-gothorita-black-3ds",
-          "cssClass": ".pokesprite.pokemon.alcremie-matcha-cream-berry-sweet-cafe-remix-gothorita-black-3ds",
+          "slug": "alcremie-matcha-cream-berry-sweet-cafe-remix-gothorita-black",
+          "cssClass": ".pokesprite.pokemon.alcremie-matcha-cream-berry-sweet-cafe-remix-gothorita-black.n3ds",
+          "modifiers": [
+            "n3ds"
+          ],
           "categories": [
             "bonus"
           ]
         },
         "shiny": {
           "name": "Alcremie-MatchaCream-BerrySweet-Bonus-CaféRemix-GothoritaBlack-3ds-★",
-          "slug": "alcremie-matcha-cream-berry-sweet-cafe-remix-gothorita-black-3ds",
-          "cssClass": ".pokesprite.pokemon.alcremie-matcha-cream-berry-sweet-cafe-remix-gothorita-black-3ds.shiny",
+          "slug": "alcremie-matcha-cream-berry-sweet-cafe-remix-gothorita-black",
+          "cssClass": ".pokesprite.pokemon.alcremie-matcha-cream-berry-sweet-cafe-remix-gothorita-black.shiny.n3ds",
           "modifiers": [
-            "shiny"
+            "shiny",
+            "n3ds"
           ],
           "categories": [
             "bonus"
@@ -236225,10 +236296,11 @@
         },
         "shiny": {
           "name": "Alcremie-MatchaCream-Bonus-CaféRemix-GothoritaBlack-3ds-★",
-          "slug": "alcremie-matcha-cream-cafe-remix-gothorita-black-3ds",
-          "cssClass": ".pokesprite.pokemon.alcremie-matcha-cream-cafe-remix-gothorita-black-3ds.shiny",
+          "slug": "alcremie-matcha-cream-cafe-remix-gothorita-black",
+          "cssClass": ".pokesprite.pokemon.alcremie-matcha-cream-cafe-remix-gothorita-black.shiny.n3ds",
           "modifiers": [
-            "shiny"
+            "shiny",
+            "n3ds"
           ],
           "categories": [
             "bonus"
@@ -238478,10 +238550,11 @@
         },
         "shiny": {
           "name": "Alcremie-MatchaCream-LoveSweet-Bonus-CaféRemix-MinccinoGray-3ds-★",
-          "slug": "alcremie-matcha-cream-love-sweet-cafe-remix-minccino-gray-3ds",
-          "cssClass": ".pokesprite.pokemon.alcremie-matcha-cream-love-sweet-cafe-remix-minccino-gray-3ds.shiny",
+          "slug": "alcremie-matcha-cream-love-sweet-cafe-remix-minccino-gray",
+          "cssClass": ".pokesprite.pokemon.alcremie-matcha-cream-love-sweet-cafe-remix-minccino-gray.shiny.n3ds",
           "modifiers": [
-            "shiny"
+            "shiny",
+            "n3ds"
           ],
           "categories": [
             "bonus"

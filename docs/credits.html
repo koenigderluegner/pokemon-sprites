@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pokémon Sprite - Credits</title>
+    <meta name="description" content="A collection of Pokémon menu sprites with a prebuilt spritesheet, metadata, and CSS classes for easy integration.">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://koenig.gg/pokemon-sprites/credits.html">
+    <meta property="og:title" content="Pokémon Sprite - Credits">
+    <meta property="og:description" content="A collection of Pokémon menu sprites with a prebuilt spritesheet, metadata, and CSS classes for easy integration.">
+    <meta property="og:image" content="https://koenig.gg/pokemon-sprites/preview.png">
+
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://koenig.gg/pokemon-sprites/credits.html">
+    <meta property="twitter:title" content="Pokémon Sprite - Credits">
+    <meta property="twitter:description" content="A collection of Pokémon menu sprites with a prebuilt spritesheet, metadata, and CSS classes for easy integration.">
+    <meta property="twitter:image" content="https://koenig.gg/pokemon-sprites/preview.png">
+
+    <link href="./docs.css" rel="stylesheet"/>
+    
+    <script type="text/javascript">
+    function clipboard(text){
+      navigator.clipboard.writeText(text);
+    }
+
+    async function downloadImage(iconName) {
+      const url = 'https://raw.githubusercontent.com/koenigderluegner/pokemon-sprites/refs/heads/main/apps/pokemon-sprite/sprites/' + iconName + '.png';
+      try {
+        const response = await fetch(url);
+        const blob = await response.blob();
+        const link = document.createElement('a');
+        link.href = URL.createObjectURL(blob);
+        link.download =  iconName + '.png';
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        URL.revokeObjectURL(link.href);
+      } catch (error) {
+        console.error('Download failed:', error);
+      }
+    }
+    </script>
+  </head>
+  <body class="container">
+<h1>Pokémon sprites</h1>
+<nav aria-label="Sprite collections"><a href="./index.html">All</a><a href="./basic.html">Basic</a><a href="./3ds.html">3DS</a><a href="./credits.html" aria-current="page">Credits</a></nav>
+
+<a id="credits"></a><h2>Credits</h2>
+<p>The sprite images are © Nintendo/Creatures Inc./GAME FREAK Inc.</p>
+<p>This is a list of present and past contributors which provided custom icons. Thank you!</p>
+<div class="credits">
+<a href="https://github.com/5310" rel="nofollow noopener" target="_blank">5310</a>
+<a href="https://www.deviantart.com/acpeters" rel="nofollow noopener" target="_blank">acpeters</a>
+<span>axel_codeinfinity</span>
+<a href="https://bsky.app/profile/bananannertoast.bsky.social" rel="nofollow noopener" target="_blank">bananannertoast</a>
+<a href="https://www.deviantart.com/boludart" rel="nofollow noopener" target="_blank">boludart</a>
+<a href="https://www.deviantart.com/carmanekko" rel="nofollow noopener" target="_blank">carmanekko</a>
+<span>Cesare_CBass</span>
+<a href="https://www.deviantart.com/ezerart" rel="nofollow noopener" target="_blank">ezerart</a>
+<a href="https://www.deviantart.com/flashythepegasus" rel="nofollow noopener" target="_blank">flashythepegasus</a>
+<a href="https://www.deviantart.com/floriandx" rel="nofollow noopener" target="_blank">floriandx</a>
+<span>Frander04</span>
+<a href="https://www.deviantart.com/futuresushi" rel="nofollow noopener" target="_blank">futuresushi</a>
+<span>gab_thebest</span>
+<a href="https://www.deviantart.com/grand-emperor-z" rel="nofollow noopener" target="_blank">grand-emperor-z</a>
+<a href="https://www.deviantart.com/hexechroma" rel="nofollow noopener" target="_blank">hexechroma</a>
+<a href="https://www.deviantart.com/larryturbo" rel="nofollow noopener" target="_blank">larryturbo</a>
+<a href="https://www.deviantart.com/leparagon" rel="nofollow noopener" target="_blank">leparagon</a>
+<a href="https://www.deviantart.com/mbcmechachu" rel="nofollow noopener" target="_blank">mbcmechachu</a>
+<a href="https://www.deviantart.com/multidiegodani" rel="nofollow noopener" target="_blank">multidiegodani</a>
+<a href="https://www.deviantart.com/radicalcharizard" rel="nofollow noopener" target="_blank">radicalcharizard</a>
+<a href="https://www.deviantart.com/robertovile" rel="nofollow noopener" target="_blank">robertovile</a>
+<span>TraviS</span>
+<a href="https://www.deviantart.com/ushcale" rel="nofollow noopener" target="_blank">ushcale</a>
+<span>Vent</span>
+<a href="https://www.deviantart.com/wolfang62" rel="nofollow noopener" target="_blank">wolfang62</a>
+<a href="https://www.deviantart.com/zerudez" rel="nofollow noopener" target="_blank">zerudez</a>
+</div>
+<p>Missing your name? <a href="https://discord.com/users/161955738690912257">Contact me via Discord</a>. Links to external sites are not managed by me and have uncontrolled content.</p>
+</body>
+</html>

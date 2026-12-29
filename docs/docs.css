@@ -110,3 +110,33 @@ tbody img {
   image-rendering: crisp-edges;
   max-width: inherit;
 }
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+nav a {
+  padding: 0.5rem 0.85rem;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  background: #eee;
+}
+
+nav a[aria-current] {
+  background: #171717;
+  color: white;
+}
+
+.prebuilt {
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.prebuilt p {
+  margin: 0.5rem 0;
+}
