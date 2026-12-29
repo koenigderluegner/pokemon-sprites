@@ -1,6 +1,11 @@
 {
   "name": "pokemon-sprites",
   "version": "1.0.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/koenigderluegner/pokemon-sprites.git",
+    "directory": "apps/pokemon-sprite"
+  },
   "files": [
     "data.json",
     "prebuilts",

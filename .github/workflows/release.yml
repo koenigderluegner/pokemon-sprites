@@ -7,6 +7,10 @@ on:
         description: Stable version (e.g. 1.0.0)
         required: true
         type: string
+      retry:
+        description: Retry an existing tag with corrected GitHub repository metadata
+        type: boolean
+        default: false
 
 concurrency: npm-release
 
@@ -25,8 +29,15 @@ jobs:
       - uses: actions/setup-node@v6
         with:
           node-version: 24
-      - run: node .github/release.mjs "$VERSION"
+      - name: Validate npm repository
+        run: |
+          node -e 'const pkg = require("./apps/pokemon-sprite/package.json")
+            if (pkg.repository?.url !== "git+https://github.com/" + process.env.GITHUB_REPOSITORY + ".git")
+              throw new Error("Check repository.url in apps/pokemon-sprite/package.json")'
+      - if: ${{ !inputs.retry }}
+        run: node .github/release.mjs "$VERSION"
       - name: Commit and tag release
+        if: ${{ !inputs.retry }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -34,6 +45,11 @@ jobs:
           git commit -m "chore(release): v$VERSION [skip ci]"
           git tag "v$VERSION"
           git push --atomic origin HEAD:main "refs/tags/v$VERSION"
+      - name: Verify retry tag belongs to main
+        if: inputs.retry
+        run: |
+          [[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          git merge-base --is-ancestor "refs/tags/v$VERSION" HEAD
 
   publish:
     needs: prepare
@@ -50,6 +66,18 @@ jobs:
         with:
           node-version: 24
           registry-url: https://registry.npmjs.org
+      - name: Restore repository metadata for a failed release
+        if: inputs.retry
+        working-directory: apps/pokemon-sprite
+        env:
+          VERSION: ${{ inputs.version }}
+        run: |
+          node -e 'const pkg = require("./package.json")
+            if (pkg.name !== "pokemon-sprites" || pkg.version !== process.env.VERSION)
+              throw new Error("Unexpected package or version")'
+          npm pkg set --workspaces=false repository.type=git \
+            "repository.url=git+https://github.com/$GITHUB_REPOSITORY.git" \
+            repository.directory=apps/pokemon-sprite
       - run: npm publish --workspaces=false --access public
         working-directory: apps/pokemon-sprite
         env:
