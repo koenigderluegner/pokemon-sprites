@@ -1,5 +1,18 @@
 # PokemonSprite
 
+## Publishing pokemon-sprites
+
+Wait for **Update Icons and Deploy** to finish on main so the committed prebuilts are current.
+Run **Actions → Release to npm → Run workflow** on main with a stable version such as `1.0.0`.
+Allow Actions to push to main and create tags. Configure npm trusted publishing for
+`release.yml` or set the repository secret `NPM_TOKEN` with publish access.
+
+The first release establishes the baseline without listing sprites. Subsequent releases
+list each PNG variant once since the previous version tag. Deleted takes precedence
+over Added, then Changed. Use conventional feat and fix subjects for tool changes.
+The workflow commits CHANGELOG.md and the version, pushes the tag, then publishes
+the tagged workspace. If publishing fails, correct the issue and re-run failed jobs.
+
 <a alt="Nx logo" href="https://nx.dev" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/nrwl/nx/master/images/nx-logo.png" width="45"></a>
 
 ✨ Your new, shiny [Nx workspace](https://nx.dev) is ready ✨.
