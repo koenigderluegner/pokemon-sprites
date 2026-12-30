@@ -37,8 +37,8 @@ Choose one stylesheet and keep its corresponding `spritesheet.png` in the same f
 | Directory | Preview | Included sprites |
 | --- | --- | --- |
 | `prebuilts/all/` | [All](https://koenig.gg/pokemon-sprites/) | Every sprite |
-| `prebuilts/basic/` | [Basic](https://koenig.gg/pokemon-sprites/basic.html) | Everything except GO, Bonus and 3DS |
-| `prebuilts/3ds/` | [3DS](https://koenig.gg/pokemon-sprites/3ds.html) | Prefers 3DS for each form and excludes GO and Bonus |
+| `prebuilts/basic/` | [Basic](https://koenig.gg/pokemon-sprites/basic.html) | Everything except GO, Bonus, Extra and 3DS |
+| `prebuilts/3ds/` | [3DS](https://koenig.gg/pokemon-sprites/3ds.html) | Prefers 3DS for each form and excludes GO, Bonus and Extra |
 
 Existing users should change `prebuilts/default/` to `prebuilts/all/`. Copy the classes from the preview for your chosen sheet. For example, 3DS Beedrill uses `pokesprite pokemon beedrill n3ds`.
 

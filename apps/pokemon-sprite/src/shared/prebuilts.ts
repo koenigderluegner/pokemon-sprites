@@ -11,13 +11,13 @@ export const prebuilts = [
     id: 'basic',
     label: 'Basic',
     page: 'basic.html',
-    description: 'Excludes GO, Bonus and 3DS variants.',
+    description: 'Excludes GO, Bonus, Extra and 3DS variants.',
   },
   {
     id: '3ds',
     label: '3DS',
     page: '3ds.html',
-    description: 'Uses the 3DS sprite when available for a form. Excludes GO and Bonus.',
+    description: 'Uses the 3DS sprite when available for a form. Excludes GO, Bonus and Extra.',
   },
 ] as const;
 
@@ -34,7 +34,9 @@ export function selectEntries(entries: PokemonEntry[], id: Prebuilt['id']) {
     .map((entry) => {
       const eligible = entry.icons.filter(
         ({ regular }) =>
-          !regular.categories?.some((category) => category === 'go' || category === 'bonus'),
+          !regular.categories?.some(
+            (category) => category === 'go' || category === 'bonus' || category === 'extra',
+          ),
       );
       const replacements = new Set(
         eligible
