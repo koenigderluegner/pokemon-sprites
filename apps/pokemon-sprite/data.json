@@ -18711,6 +18711,374 @@
       },
       {
         "regular": {
+          "name": "Pikachu-GO-GOTour2027Elio",
+          "slug": "pikachu-gotour2027-elio",
+          "cssClass": ".pokesprite.pokemon.pikachu-gotour2027-elio",
+          "categories": [
+            "go"
+          ]
+        },
+        "shiny": {
+          "name": "Pikachu-GO-GOTour2027Elio-★",
+          "slug": "pikachu-gotour2027-elio",
+          "cssClass": ".pokesprite.pokemon.pikachu-gotour2027-elio.shiny",
+          "modifiers": [
+            "shiny"
+          ],
+          "categories": [
+            "go"
+          ]
+        }
+      },
+      {
+        "regular": {
+          "name": "Pikachu-GO-GOTour2027Elio-3DS",
+          "slug": "pikachu-gotour2027-elio",
+          "cssClass": ".pokesprite.pokemon.pikachu-gotour2027-elio.n3ds",
+          "modifiers": [
+            "n3ds"
+          ],
+          "categories": [
+            "go"
+          ]
+        },
+        "shiny": {
+          "name": "Pikachu-GO-GOTour2027Elio-3DS-★",
+          "slug": "pikachu-gotour2027-elio",
+          "cssClass": ".pokesprite.pokemon.pikachu-gotour2027-elio.shiny.n3ds",
+          "modifiers": [
+            "shiny",
+            "n3ds"
+          ],
+          "categories": [
+            "go"
+          ]
+        }
+      },
+      {
+        "regular": {
+          "name": "Pikachu-GO-GOTour2027Elio-F",
+          "slug": "pikachu-gotour2027-elio-f",
+          "cssClass": ".pokesprite.pokemon.pikachu-gotour2027-elio-f",
+          "categories": [
+            "go"
+          ]
+        },
+        "shiny": {
+          "name": "Pikachu-GO-GOTour2027Elio-F-★",
+          "slug": "pikachu-gotour2027-elio-f",
+          "cssClass": ".pokesprite.pokemon.pikachu-gotour2027-elio-f.shiny",
+          "modifiers": [
+            "shiny"
+          ],
+          "categories": [
+            "go"
+          ]
+        }
+      },
+      {
+        "regular": {
+          "name": "Pikachu-GO-GOTour2027Elio-F-3DS",
+          "slug": "pikachu-gotour2027-elio-f",
+          "cssClass": ".pokesprite.pokemon.pikachu-gotour2027-elio-f.n3ds",
+          "modifiers": [
+            "n3ds"
+          ],
+          "categories": [
+            "go"
+          ]
+        },
+        "shiny": {
+          "name": "Pikachu-GO-GOTour2027Elio-F-3DS-★",
+          "slug": "pikachu-gotour2027-elio-f",
+          "cssClass": ".pokesprite.pokemon.pikachu-gotour2027-elio-f.shiny.n3ds",
+          "modifiers": [
+            "shiny",
+            "n3ds"
+          ],
+          "categories": [
+            "go"
+          ]
+        }
+      },
+      {
+        "regular": {
+          "name": "Pikachu-GO-GOTour2027ElioActiveHat",
+          "slug": "pikachu-gotour2027-elio-active-hat",
+          "cssClass": ".pokesprite.pokemon.pikachu-gotour2027-elio-active-hat",
+          "categories": [
+            "go"
+          ]
+        },
+        "shiny": {
+          "name": "Pikachu-GO-GOTour2027ElioActiveHat-★",
+          "slug": "pikachu-gotour2027-elio-active-hat",
+          "cssClass": ".pokesprite.pokemon.pikachu-gotour2027-elio-active-hat.shiny",
+          "modifiers": [
+            "shiny"
+          ],
+          "categories": [
+            "go"
+          ]
+        }
+      },
+      {
+        "regular": {
+          "name": "Pikachu-GO-GOTour2027ElioActiveHat-3DS",
+          "slug": "pikachu-gotour2027-elio-active-hat",
+          "cssClass": ".pokesprite.pokemon.pikachu-gotour2027-elio-active-hat.n3ds",
+          "modifiers": [
+            "n3ds"
+          ],
+          "categories": [
+            "go"
+          ]
+        },
+        "shiny": {
+          "name": "Pikachu-GO-GOTour2027ElioActiveHat-3DS-★",
+          "slug": "pikachu-gotour2027-elio-active-hat",
+          "cssClass": ".pokesprite.pokemon.pikachu-gotour2027-elio-active-hat.shiny.n3ds",
+          "modifiers": [
+            "shiny",
+            "n3ds"
+          ],
+          "categories": [
+            "go"
+          ]
+        }
+      },
+      {
+        "regular": {
+          "name": "Pikachu-GO-GOTour2027ElioActiveHat-F",
+          "slug": "pikachu-gotour2027-elio-active-hat-f",
+          "cssClass": ".pokesprite.pokemon.pikachu-gotour2027-elio-active-hat-f",
+          "categories": [
+            "go"
+          ]
+        },
+        "shiny": {
+          "name": "Pikachu-GO-GOTour2027ElioActiveHat-F-★",
+          "slug": "pikachu-gotour2027-elio-active-hat-f",
+          "cssClass": ".pokesprite.pokemon.pikachu-gotour2027-elio-active-hat-f.shiny",
+          "modifiers": [
+            "shiny"
+          ],
+          "categories": [
+            "go"
+          ]
+        }
+      },
+      {
+        "regular": {
+          "name": "Pikachu-GO-GOTour2027ElioActiveHat-F-3DS",
+          "slug": "pikachu-gotour2027-elio-active-hat-f",
+          "cssClass": ".pokesprite.pokemon.pikachu-gotour2027-elio-active-hat-f.n3ds",
+          "modifiers": [
+            "n3ds"
+          ],
+          "categories": [
+            "go"
+          ]
+        },
+        "shiny": {
+          "name": "Pikachu-GO-GOTour2027ElioActiveHat-F-3DS-★",
+          "slug": "pikachu-gotour2027-elio-active-hat-f",
+          "cssClass": ".pokesprite.pokemon.pikachu-gotour2027-elio-active-hat-f.shiny.n3ds",
+          "modifiers": [
+            "shiny",
+            "n3ds"
+          ],
+          "categories": [
+            "go"
+          ]
+        }
+      },
+      {
+        "regular": {
+          "name": "Pikachu-GO-GOTour2027Selene",
+          "slug": "pikachu-gotour2027-selene",
+          "cssClass": ".pokesprite.pokemon.pikachu-gotour2027-selene",
+          "categories": [
+            "go"
+          ]
+        },
+        "shiny": {
+          "name": "Pikachu-GO-GOTour2027Selene-★",
+          "slug": "pikachu-gotour2027-selene",
+          "cssClass": ".pokesprite.pokemon.pikachu-gotour2027-selene.shiny",
+          "modifiers": [
+            "shiny"
+          ],
+          "categories": [
+            "go"
+          ]
+        }
+      },
+      {
+        "regular": {
+          "name": "Pikachu-GO-GOTour2027Selene-3DS",
+          "slug": "pikachu-gotour2027-selene",
+          "cssClass": ".pokesprite.pokemon.pikachu-gotour2027-selene.n3ds",
+          "modifiers": [
+            "n3ds"
+          ],
+          "categories": [
+            "go"
+          ]
+        },
+        "shiny": {
+          "name": "Pikachu-GO-GOTour2027Selene-3DS-★",
+          "slug": "pikachu-gotour2027-selene",
+          "cssClass": ".pokesprite.pokemon.pikachu-gotour2027-selene.shiny.n3ds",
+          "modifiers": [
+            "shiny",
+            "n3ds"
+          ],
+          "categories": [
+            "go"
+          ]
+        }
+      },
+      {
+        "regular": {
+          "name": "Pikachu-GO-GOTour2027Selene-F",
+          "slug": "pikachu-gotour2027-selene-f",
+          "cssClass": ".pokesprite.pokemon.pikachu-gotour2027-selene-f",
+          "categories": [
+            "go"
+          ]
+        },
+        "shiny": {
+          "name": "Pikachu-GO-GOTour2027Selene-F-★",
+          "slug": "pikachu-gotour2027-selene-f",
+          "cssClass": ".pokesprite.pokemon.pikachu-gotour2027-selene-f.shiny",
+          "modifiers": [
+            "shiny"
+          ],
+          "categories": [
+            "go"
+          ]
+        }
+      },
+      {
+        "regular": {
+          "name": "Pikachu-GO-GOTour2027Selene-F-3DS",
+          "slug": "pikachu-gotour2027-selene-f",
+          "cssClass": ".pokesprite.pokemon.pikachu-gotour2027-selene-f.n3ds",
+          "modifiers": [
+            "n3ds"
+          ],
+          "categories": [
+            "go"
+          ]
+        },
+        "shiny": {
+          "name": "Pikachu-GO-GOTour2027Selene-F-3DS-★",
+          "slug": "pikachu-gotour2027-selene-f",
+          "cssClass": ".pokesprite.pokemon.pikachu-gotour2027-selene-f.shiny.n3ds",
+          "modifiers": [
+            "shiny",
+            "n3ds"
+          ],
+          "categories": [
+            "go"
+          ]
+        }
+      },
+      {
+        "regular": {
+          "name": "Pikachu-GO-GOTour2027SeleneVacationHat",
+          "slug": "pikachu-gotour2027-selene-vacation-hat",
+          "cssClass": ".pokesprite.pokemon.pikachu-gotour2027-selene-vacation-hat",
+          "categories": [
+            "go"
+          ]
+        },
+        "shiny": {
+          "name": "Pikachu-GO-GOTour2027SeleneVacationHat-★",
+          "slug": "pikachu-gotour2027-selene-vacation-hat",
+          "cssClass": ".pokesprite.pokemon.pikachu-gotour2027-selene-vacation-hat.shiny",
+          "modifiers": [
+            "shiny"
+          ],
+          "categories": [
+            "go"
+          ]
+        }
+      },
+      {
+        "regular": {
+          "name": "Pikachu-GO-GOTour2027SeleneVacationHat-3DS",
+          "slug": "pikachu-gotour2027-selene-vacation-hat",
+          "cssClass": ".pokesprite.pokemon.pikachu-gotour2027-selene-vacation-hat.n3ds",
+          "modifiers": [
+            "n3ds"
+          ],
+          "categories": [
+            "go"
+          ]
+        },
+        "shiny": {
+          "name": "Pikachu-GO-GOTour2027SeleneVacationHat-3DS-★",
+          "slug": "pikachu-gotour2027-selene-vacation-hat",
+          "cssClass": ".pokesprite.pokemon.pikachu-gotour2027-selene-vacation-hat.shiny.n3ds",
+          "modifiers": [
+            "shiny",
+            "n3ds"
+          ],
+          "categories": [
+            "go"
+          ]
+        }
+      },
+      {
+        "regular": {
+          "name": "Pikachu-GO-GOTour2027SeleneVacationHat-F",
+          "slug": "pikachu-gotour2027-selene-vacation-hat-f",
+          "cssClass": ".pokesprite.pokemon.pikachu-gotour2027-selene-vacation-hat-f",
+          "categories": [
+            "go"
+          ]
+        },
+        "shiny": {
+          "name": "Pikachu-GO-GOTour2027SeleneVacationHat-F-★",
+          "slug": "pikachu-gotour2027-selene-vacation-hat-f",
+          "cssClass": ".pokesprite.pokemon.pikachu-gotour2027-selene-vacation-hat-f.shiny",
+          "modifiers": [
+            "shiny"
+          ],
+          "categories": [
+            "go"
+          ]
+        }
+      },
+      {
+        "regular": {
+          "name": "Pikachu-GO-GOTour2027SeleneVacationHat-F-3DS",
+          "slug": "pikachu-gotour2027-selene-vacation-hat-f",
+          "cssClass": ".pokesprite.pokemon.pikachu-gotour2027-selene-vacation-hat-f.n3ds",
+          "modifiers": [
+            "n3ds"
+          ],
+          "categories": [
+            "go"
+          ]
+        },
+        "shiny": {
+          "name": "Pikachu-GO-GOTour2027SeleneVacationHat-F-3DS-★",
+          "slug": "pikachu-gotour2027-selene-vacation-hat-f",
+          "cssClass": ".pokesprite.pokemon.pikachu-gotour2027-selene-vacation-hat-f.shiny.n3ds",
+          "modifiers": [
+            "shiny",
+            "n3ds"
+          ],
+          "categories": [
+            "go"
+          ]
+        }
+      },
+      {
+        "regular": {
           "name": "Pikachu-GO-Halloween2017",
           "slug": "pikachu-halloween2017",
           "cssClass": ".pokesprite.pokemon.pikachu-halloween2017",
