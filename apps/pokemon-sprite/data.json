@@ -140773,6 +140773,25 @@
       },
       {
         "regular": {
+          "name": "Groudon-Primal-Switch-Showdown",
+          "slug": "groudon-primal-showdown",
+          "cssClass": ".pokesprite.pokemon.groudon-primal-showdown.switch",
+          "modifiers": [
+            "switch"
+          ]
+        },
+        "shiny": {
+          "name": "Groudon-Primal-Switch-Showdown-★",
+          "slug": "groudon-primal-showdown",
+          "cssClass": ".pokesprite.pokemon.groudon-primal-showdown.shiny.switch",
+          "modifiers": [
+            "shiny",
+            "switch"
+          ]
+        }
+      },
+      {
+        "regular": {
           "name": "Groudon-Bonus-Anime-Meta",
           "slug": "groudon-anime-meta",
           "cssClass": ".pokesprite.pokemon.groudon-anime-meta",
