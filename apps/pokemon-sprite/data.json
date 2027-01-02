@@ -140607,6 +140607,25 @@
       },
       {
         "regular": {
+          "name": "Kyogre-Primal-Switch-Showdown",
+          "slug": "kyogre-primal-showdown",
+          "cssClass": ".pokesprite.pokemon.kyogre-primal-showdown.switch",
+          "modifiers": [
+            "switch"
+          ]
+        },
+        "shiny": {
+          "name": "Kyogre-Primal-Switch-Showdown-★",
+          "slug": "kyogre-primal-showdown",
+          "cssClass": ".pokesprite.pokemon.kyogre-primal-showdown.shiny.switch",
+          "modifiers": [
+            "shiny",
+            "switch"
+          ]
+        }
+      },
+      {
+        "regular": {
           "name": "Kyogre-Bonus-Manga-SeaDemon",
           "slug": "kyogre-manga-sea-demon",
           "cssClass": ".pokesprite.pokemon.kyogre-manga-sea-demon",
